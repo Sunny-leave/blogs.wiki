@@ -1,4 +1,4 @@
-# ## ### ## # # Welcome to the blog`s` wiki!
+* Welcome to the blog`s` wiki! *
 ##test
 >test
 ```
